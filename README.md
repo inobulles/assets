@@ -8,7 +8,7 @@ Add this repository as a [Bob](https://github.com/inobulles/bob) dependency, pin
 
 ```fl
 deps = [
-	Dep.git("https://github.com/inobulles/assets", "v0.1.0"),
+	Dep.git("https://github.com/inobulles/assets", "v4.0.0"),
 ]
 ```
 
