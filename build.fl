@@ -1,0 +1,7 @@
+import bob
+
+install = {
+	"fonts": "share/aqua/fonts",
+}
+
+run = none
